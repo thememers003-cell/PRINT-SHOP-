@@ -235,8 +235,16 @@ export default async function HomePage() {
       </main>
 
       {/* Footer */}
-      <footer className="border-t bg-white py-6 text-center text-sm text-slate-500">
-        <p>© 2026 Print Bro. Production-ready multi-shop printing infrastructure.</p>
+      <footer className="border-t bg-white py-6 px-4 text-center text-sm text-slate-500 space-y-2">
+        <p className="font-medium text-slate-700">
+          © 2026 Print Bro • Designed for Xerox Shops by <strong>RiseUp Solutions</strong> (A Product Under RiseUp Solutions)
+        </p>
+        <p className="text-xs text-slate-500">
+          All customer payments are handled by RiseUp Solutions with transparent settlements to partner shops.{' '}
+          <Link href="/terms" className="text-blue-600 font-semibold hover:underline">
+            Terms &amp; Conditions →
+          </Link>
+        </p>
       </footer>
     </div>
   );
