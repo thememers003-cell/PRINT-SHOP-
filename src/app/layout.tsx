@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Print Bro | Xerox Shop Management & Online Printing Platform',
-  description: 'Connect with local Xerox & print shops, upload documents, preview in real-time, pay and track your prints.',
+  title: 'Print Bro — SaaS Product by RiseUp Solutions | printbro.riseupsolutions.in',
+  description: 'Print Bro (printbro.riseupsolutions.in) is a cloud SaaS product by RiseUp Solutions for Xerox & print shops. Upload documents, preview in real-time, pay via UPI, and track your prints.',
 };
 
 export default function RootLayout({

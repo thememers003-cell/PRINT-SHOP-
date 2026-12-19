@@ -12,7 +12,8 @@ import {
   PlusCircle,
   FileText,
   UploadCloud,
-  Phone
+  Phone,
+  Mail
 } from 'lucide-react';
 import { PrintBroLogo } from '@/components/brand/PrintBroLogo';
 
@@ -34,6 +35,12 @@ export default async function HomePage() {
           </div>
           <div className="flex items-center space-x-3">
             <Link
+              href="/contact"
+              className="px-4 py-2 text-sm font-medium text-slate-700 hover:text-blue-600 transition"
+            >
+              Contact Us
+            </Link>
+            <Link
               href="/login"
               className="px-4 py-2 text-sm font-medium text-slate-700 hover:text-blue-600 transition"
             >
@@ -53,7 +60,7 @@ export default async function HomePage() {
       <main className="flex-1 max-w-7xl mx-auto px-4 py-12 flex flex-col items-center text-center justify-center">
         <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-semibold uppercase tracking-wide mb-6">
           <Zap className="w-3.5 h-3.5 text-blue-600" />
-          <span>Modernizing India&apos;s Xerox Ecosystem</span>
+          <span>A SaaS Product by RiseUp Solutions • printbro.riseupsolutions.in</span>
         </div>
         <h1 className="text-4xl sm:text-6xl font-extrabold text-slate-900 tracking-tight max-w-4xl">
           Zero-Queue Printing & Automated Shop Management
@@ -160,12 +167,28 @@ export default async function HomePage() {
           <div className="p-5 rounded-2xl bg-gradient-to-br from-slate-900 to-slate-800 text-white shadow-sm flex flex-col justify-between">
             <div>
               <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-400">
-                Installation &amp; Serve PRO
+                Contact Us &amp; Serve PRO
               </span>
-              <h3 className="text-sm font-bold text-white mt-1">G Manish Kumar</h3>
+              <h3 className="text-sm font-bold text-white mt-1">GANGALA MANISH KUMAR</h3>
+              <div className="mt-1.5 space-y-1 text-[11px] text-slate-300">
+                <a
+                  href="mailto:gangalamanishkumar@gmail.com"
+                  className="flex items-center space-x-1.5 hover:text-emerald-300 transition truncate"
+                >
+                  <Mail className="w-3 h-3 text-emerald-400 flex-shrink-0" />
+                  <span className="truncate">gangalamanishkumar@gmail.com</span>
+                </a>
+                <a
+                  href="mailto:info@riseupsolutions.in"
+                  className="flex items-center space-x-1.5 hover:text-blue-300 transition truncate"
+                >
+                  <Mail className="w-3 h-3 text-blue-400 flex-shrink-0" />
+                  <span className="truncate">info@riseupsolutions.in</span>
+                </a>
+              </div>
             </div>
             <a
-              href="tel:9989876985"
+              href="tel:+919989876985"
               className="mt-3 inline-flex items-center justify-center space-x-2 px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs transition"
             >
               <Phone className="w-3.5 h-3.5" />
@@ -237,10 +260,32 @@ export default async function HomePage() {
       {/* Footer */}
       <footer className="border-t bg-white py-6 px-4 text-center text-sm text-slate-500 space-y-2">
         <p className="font-medium text-slate-700">
-          © 2026 Print Bro • Designed for Xerox Shops by <strong>RiseUp Solutions</strong> (A Product Under RiseUp Solutions)
+          © 2026 Print Bro (printbro.riseupsolutions.in) • A SaaS Product by{' '}
+          <a
+            href="https://riseupsolutions.in"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-bold text-slate-900 hover:text-blue-600 transition"
+          >
+            RiseUp Solutions
+          </a>
+        </p>
+        <p className="text-xs text-slate-600">
+          Contact: <strong>GANGALA MANISH KUMAR</strong> •{' '}
+          <a href="mailto:gangalamanishkumar@gmail.com" className="text-blue-600 hover:underline">
+            gangalamanishkumar@gmail.com
+          </a>{' '}
+          •{' '}
+          <a href="mailto:info@riseupsolutions.in" className="text-blue-600 hover:underline">
+            info@riseupsolutions.in
+          </a>
         </p>
         <p className="text-xs text-slate-500">
           All customer payments are handled by RiseUp Solutions with transparent settlements to partner shops.{' '}
+          <Link href="/contact" className="text-blue-600 font-semibold hover:underline">
+            Contact Us
+          </Link>
+          {' • '}
           <Link href="/terms" className="text-blue-600 font-semibold hover:underline">
             Terms &amp; Conditions →
           </Link>

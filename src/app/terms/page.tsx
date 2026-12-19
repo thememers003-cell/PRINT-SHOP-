@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowLeft, ShieldCheck, CreditCard, Store, FileText, Phone } from 'lucide-react';
+import { ArrowLeft, ShieldCheck, CreditCard, Store, FileText, Phone, Mail } from 'lucide-react';
 import { PrintBroLogo } from '@/components/brand/PrintBroLogo';
 
 export default function TermsPage() {
@@ -73,17 +73,27 @@ export default function TermsPage() {
           </section>
 
           <section className="p-4 rounded-2xl bg-slate-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div>
+            <div className="space-y-1">
               <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-400">
-                Installation &amp; Serve PRO Support
+                Contact Us &amp; Serve PRO Support
               </span>
-              <p className="text-sm font-bold mt-0.5">
-                RiseUp Solutions — G Manish Kumar
+              <p className="text-sm font-bold">
+                RiseUp Solutions — GANGALA MANISH KUMAR
               </p>
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-300">
+                <a href="mailto:gangalamanishkumar@gmail.com" className="inline-flex items-center space-x-1 hover:text-emerald-300 transition">
+                  <Mail className="w-3.5 h-3.5 text-emerald-400" />
+                  <span>gangalamanishkumar@gmail.com</span>
+                </a>
+                <a href="mailto:info@riseupsolutions.in" className="inline-flex items-center space-x-1 hover:text-blue-300 transition">
+                  <Mail className="w-3.5 h-3.5 text-blue-400" />
+                  <span>info@riseupsolutions.in</span>
+                </a>
+              </div>
             </div>
             <a
-              href="tel:9989876985"
-              className="inline-flex items-center justify-center space-x-2 px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs transition"
+              href="tel:+919989876985"
+              className="inline-flex items-center justify-center space-x-2 px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs transition flex-shrink-0"
             >
               <Phone className="w-3.5 h-3.5" />
               <span>Call: 9989876985</span>
